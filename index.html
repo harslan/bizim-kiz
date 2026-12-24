@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bizim Kız</title>
+<meta name="description" content="Anne sözleriyle büyüyen minik bir model. Işığa dokun, konuşsun.">
+<meta property="og:title" content="Bizim Kız"><meta property="og:description" content="Anne sözleriyle büyüyen minik bir model. Işığa dokun, konuşsun."><meta property="og:type" content="website"><meta property="og:url" content="https://harslan.github.io/bizim-kiz/"><meta property="og:image" content="https://harslan.github.io/bizim-kiz/kart.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='17' r='13' fill='%23ffc766'/%3E%3Cg fill='%23542b1a'%3E%3Ccircle cx='11.5' cy='16' r='2'/%3E%3Ccircle cx='20.5' cy='16' r='2'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Baloo;font-weight:700;font-display:swap;src:url(f/baloo-latin-ext.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:Baloo;font-weight:700;font-display:swap;src:url(f/baloo-latin.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:Nun;font-weight:600;font-display:swap;src:url(f/nunito-latin-ext.woff2);unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:Nun;font-weight:600;font-display:swap;src:url(f/nunito-latin.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@property --r{syntax:'<number>';inherits:true;initial-value:9}
+@property --k{syntax:'<number>';inherits:true;initial-value:0}
+:root{--gece:#17110d;--krem:#fff0d6;--bal:#ffc766;--soluk:#c9ae8b;--cizgi:#4a3626;--kiremit:#c94b3f;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--gece);color:var(--krem);font:600 17px/1.55 Nun,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:600px;margin:0 auto;padding-bottom:64px}
+h1,h2,#soz{font-family:Baloo,system-ui,sans-serif;font-weight:700;line-height:1.15;text-wrap:balance}
+#sahne{position:relative;aspect-ratio:4/5;container-type:inline-size;overflow:hidden;background:#000;transition:--r 1.3s ease,--k 1.3s ease;isolation:isolate}
+#oda{position:absolute;inset:0;width:100%;height:100%;display:block}
+#golge{position:absolute;inset:0;mix-blend-mode:multiply;background:
+ linear-gradient(rgb(238 240 225/var(--k)),rgb(238 240 225/var(--k))),
+ radial-gradient(circle at 50% 56.9%,#ffd9a0 0,#e8b67a calc(var(--r)*.45cqw),#8a6038 calc(var(--r)*1cqw),#33210f calc(var(--r)*1.7cqw),#0b0705 calc(var(--r)*2.7cqw))}
+#hale{position:absolute;left:50%;top:56.9%;width:58cqw;height:58cqw;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgb(255 196 96/.85),rgb(255 170 70/.32) 32%,transparent 68%);mix-blend-mode:screen;pointer-events:none;animation:nefes 3.4s ease-in-out infinite}
+#kiz{position:absolute;left:50%;top:56.9%;width:25cqw;height:25cqw;transform:translate(-50%,-56%);background:none;border:0;padding:0;cursor:pointer;border-radius:50%;-webkit-tap-highlight-color:transparent}
+#kiz:focus-visible{outline:3px solid var(--krem);outline-offset:2px}
+#kiz svg{width:100%;height:100%;overflow:visible;display:block;animation:sallan 3.4s ease-in-out infinite;transform-origin:50% 85%}
+#kiz.zip svg{animation:zipla .45s ease}
+#goz{transform-origin:50px 50px;animation:kirp 4.6s infinite}
+.uyku #acik,.konusan #kapali-agiz,#kiz:not(.uyku) #kapali,#kiz:not(.konusan) #agiz{display:none}
+#agiz{transform-origin:50px 67px;animation:konus .16s infinite alternate}
+#ust{position:absolute;inset:0 0 auto;height:43%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:0 5cqw;text-align:center;pointer-events:none;text-shadow:0 0 14px #000a,0 2px 6px #000a}
+#soz{font-size:8.4cqw;min-height:1.15em;overflow-wrap:anywhere}
+#soz.uzun{font-size:5.8cqw}
+#not{color:#ffe0a3;font-size:max(14px,2.9cqw);min-height:1.6em;margin-top:.3em}
+#baslik{position:absolute;top:4cqw;left:0;right:0;text-align:center;font-size:max(15px,3.4cqw);color:var(--krem);text-shadow:0 1px 6px #000}
+section,#yas{padding:0 20px}
+#yas{padding-top:22px}
+#yas label{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+#yas b{font:700 22px/1.2 Baloo,sans-serif;color:var(--bal)}
+#yas span{color:var(--soluk);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:44px;accent-color:var(--bal);cursor:pointer}
+section{margin-top:44px}
+h2{font-size:27px;margin-bottom:8px}
+p{max-width:60ch}.s{color:var(--soluk);font-size:15px}
+form{margin-top:14px;display:grid;gap:10px}
+input[type=text]{width:100%;min-height:54px;border-radius:12px;border:2px solid var(--cizgi);background:#241a13;color:var(--krem);font:inherit;padding:0 16px}
+input[type=text]:focus{outline:0;border-color:var(--bal)}input::placeholder{color:#a48b6c}
+.dg{display:flex;gap:10px;flex-wrap:wrap}
+.b{min-height:50px;padding:0 20px;display:inline-flex;align-items:center;text-decoration:none;border-radius:12px;font:700 18px Baloo,sans-serif;cursor:pointer;border:2px solid var(--bal);background:var(--bal);color:#2b1a0c}
+.b.iki{background:none;color:var(--bal)}.b:focus-visible,a:focus-visible{outline:3px solid var(--krem);outline-offset:2px}
+ol{list-style:none;padding:0;margin-top:14px}
+#gunluk li{border-top:1px solid var(--cizgi);padding:14px 0;display:grid;grid-template-columns:76px 1fr;gap:4px 14px}
+#gunluk b{font:700 20px/1.3 Baloo,sans-serif;color:var(--bal)}
+#liste{columns:2 220px;column-gap:28px;font-size:16px}
+#liste li{break-inside:avoid;padding:4px 6px;margin:0 -6px;border-radius:6px;transition:background .4s}
+#liste li.parla{background:var(--kiremit);color:#fff}
+a{color:var(--bal)}
+@keyframes nefes{50%{transform:translate(-50%,-50%) scale(1.07)}}
+@keyframes sallan{50%{transform:scale(1.03,.97)}}
+@keyframes zipla{35%{transform:translateY(-22%) scale(.94,1.08)}80%{transform:scale(1.07,.93)}}
+@keyframes kirp{0%,95%,100%{transform:scaleY(1)}97.5%{transform:scaleY(.08)}}
+@keyframes konus{from{transform:scaleY(.35)}to{transform:scaleY(1.1)}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<div id="sahne"><img id="oda" src="oda.jpg" alt="Eski bir büfe, dantel örtü, çay bardağı, terlikler ve anneyle çocuğunun fotoğrafı">
+<div id="golge"></div><div id="hale"></div>
+<h1 id="baslik">Bizim Kız</h1>
+<div id="ust"><div id="soz" aria-live="polite"></div><div id="not"></div></div>
+<button id="kiz" aria-label="Kızı konuştur"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="g" cx=".4" cy=".36" r=".66"><stop offset="0" stop-color="#fffbe6"/><stop offset=".55" stop-color="#ffe690"/><stop offset="1" stop-color="#ffb347"/></radialGradient></defs>
+<path d="M49 14C46 3 58 0 60 8" fill="none" stroke="#ffcc66" stroke-width="4.5" stroke-linecap="round"/><circle cx="50" cy="54" r="42" fill="url(#g)"/>
+<circle cx="26" cy="62" r="7" fill="#ff8061" opacity=".45"/><circle cx="74" cy="62" r="7" fill="#ff8061" opacity=".45"/>
+<g fill="none" stroke="#542b1a" stroke-width="4" stroke-linecap="round"><g id="kapali"><path d="M30 51q6 6 12 0M58 51q6 6 12 0"/></g><path id="kapali-agiz" d="M44 64q6 6 12 0"/></g>
+<g id="acik" fill="#542b1a"><g id="goz"><circle cx="36" cy="52" r="6"/><circle cx="64" cy="52" r="6"/><circle cx="38" cy="49.6" r="2" fill="#fff"/><circle cx="66" cy="49.6" r="2" fill="#fff"/></g></g>
+<ellipse id="agiz" cx="50" cy="67" rx="6" ry="6" fill="#542b1a"/></svg></button></div>
+<div id="yas"><label for="kay"><b id="ad">Büyüdü</b><span id="adim">847. adım</span></label><input id="kay" type="range" min="0" max="4" step="1" value="4"><p class="s">Kaydır, bebekliğini gör. Işığa dokun, konuşsun.</p></div>
+
+<section><h2>Sen de bir cümle öğret</h2><p>Çocukken sana en çok söylenen cümle neydi?</p>
+<form id="f"><input id="c" type="text" maxlength="80" required aria-label="Öğreteceğin cümle" placeholder="Terliksiz gezme, üşütürsün." autocomplete="off">
+<div class="dg"><a class="b" id="x" href="#c" target="_blank" rel="noopener">X'te öğret</a><button class="b iki" type="button" id="kop">Kopyala</button></div></form>
+<p class="s" id="durum" role="status" style="margin-top:12px">Cümlen X'te açılır, sen gönderirsin. Uygun olanları listesine ekleriz, kız sonraki büyümesinde öğrenir. İsim, telefon gibi özel şeyler yazma.</p></section>
+
+<section><h2>Büyüme günlüğü</h2><ol id="gunluk"></ol></section>
+<section><h2>Bildiği <span id="n">85</span> cümle</h2><p class="s">Dünyada bildiği tek şey bunlar. Bir cümleyi aynen söylerse burada yanar.</p><ol id="liste"></ol></section>
+<section><h2>Nasıl konuşuyor?</h2><p>Bizim kız <span id="sayi">236.064</span> sayıdan oluşan minik bir dil modeli. Sıfırdan eğitildi, bu cümlelerden başka hiçbir şey görmedi. Harf harf konuşuyor: her seferinde sıradaki harfi tahmin ediyor.</p>
+<p style="margin-top:10px">Bebekken uyduruyor, büyüyünce duyduğunu söylüyor. Ne öğretirsek o oluyor.</p>
+<p class="s" style="margin-top:14px">Sunucu yok, kız senin telefonunda düşünüyor. <a href="https://github.com/harslan/bizim-kiz">Kodu GitHub'da</a>, istersen <a href="anne.txt">anne.txt</a> dosyasına cümle de önerebilirsin. İlk 85 cümleyi ve kodu Claude Opus 5.6 yazdı. İlham: <a href="https://x.com/Avenoxai/status/2136142035761701114">Avenox'un filmi</a>.</p></section>
+</main><script type="module">
+import {yukle,soyle} from './beyin.js';
+const X_POST='';                       // videonun X'teki numarası gelince buraya
+const $=i=>document.getElementById(i),AD=['Yeni doğdu','Bebek','Emekliyor','Çocuk','Büyüdü'],IK=[[9,0],[14,0],[21,0],[33,0],[60,.86]],PES=[760,620,560,520,500];
+const j=async f=>(await fetch(f)).json(),cfg=await j('kiz.json'),C=(await(await fetch('anne.txt')).text()).split('\n').map(s=>s.split('|')[0].trim()).filter(Boolean),bil=new Set(C);
+$('n').textContent=C.length;$('sayi').textContent=cfg.sayi.toLocaleString('tr');$('liste').append(...C.map(s=>Object.assign(document.createElement('li'),{textContent:s})));
+$('gunluk').append(...(await j('gunluk.json')).reverse().map(g=>{const l=document.createElement('li'),b=document.createElement('b'),d=document.createElement('div'),p=document.createElement('p'),s=document.createElement('p');b.textContent=g.gun+'. gün';p.textContent='“'+g.soz+'”';s.className='s';s.textContent=`${g.tarih}, ${g.cumle} cümle. Büyüyünce ilk sözü.`;d.append(p,s);l.append(b,d);return l}));
+const W={};const beyin=i=>W[i]??=yukle(cfg,cfg.yaslar[i].dosya);
+let yas=4,no=0,ses;const azal=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function bip(h){if(!ses)return;const st='aeıioöuü'.indexOf(h.toLocaleLowerCase('tr')),o=ses.createOscillator(),g=ses.createGain(),t=ses.currentTime;o.type='triangle';o.frequency.setValueAtTime(PES[yas]*2**(([0,3,5,7,-3,-1,-5,2][st]??(yas?-2:Math.random()*14-6))/12),t);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.09,t+.008);g.gain.exponentialRampToValueAtTime(.001,t+.1);o.connect(g).connect(ses.destination);o.start(t);o.stop(t+.12)}
+function boy(){const[r,k]=IK[yas];$('sahne').style.setProperty('--r',r);$('sahne').style.setProperty('--k',k);$('ad').textContent=AD[yas];$('adim').textContent=cfg.yaslar[yas].adim+'. adım';$('kiz').classList.toggle('uyku',yas===0)}
+const bekle=ms=>new Promise(r=>setTimeout(r,ms));
+async function konus(ilk){const ben=++no,w=await beyin(yas);let s='';for(let i=0;i<8&&s.length<3;i++)s=ilk??soyle(cfg,w,yas===4?.85:.8);if(ben!==no)return;if(s.length>44)s=s.slice(0,44).trim()+'…';
+ const k=$('kiz');k.classList.remove('zip');void k.offsetWidth;k.classList.add('zip','konusan');$('soz').classList.toggle('uzun',s.length>22);$('not').textContent='';document.querySelector('.parla')?.classList.remove('parla');
+ for(let i=1;i<=s.length;i++){if(ben!==no)return;$('soz').textContent=s.slice(0,i);if(s[i-1]!==' ')bip(s[i-1]);if(!azal)await bekle([32,75,58,58,72][yas])}
+ k.classList.remove('konusan');const d=bil.has(s);$('not').textContent=d?'annesinden duymuş':yas<2?'daha konuşamıyor':'bunu kendi uydurdu';if(d)$('liste').children[C.indexOf(s)].classList.add('parla')}
+$('kiz').onclick=()=>{ses??=new(window.AudioContext||webkitAudioContext)();ses.resume();konus()};
+$('kiz').addEventListener('animationend',e=>e.animationName==='zipla'&&$('kiz').classList.remove('zip'));
+$('kay').oninput=e=>{yas=+e.target.value;boy();konus()};
+const metin=()=>`Bizim kıza bir cümle: “${$('c').value.trim()}”`;
+$('f').onsubmit=e=>{e.preventDefault();$('x').click()};
+$('x').onclick=e=>{if(!$('f').reportValidity()||!$('c').value.trim()){e.preventDefault();return}const u=new URL('https://x.com/intent/post');u.searchParams.set('text',(X_POST?'':'@harslan_ai ')+metin());if(X_POST)u.searchParams.set('in_reply_to',X_POST);$('x').href=u;$('durum').textContent='X açılıyor. Orada gönderince cümlen bize ulaşır :)'};
+$('kop').onclick=async()=>{if(!$('f').reportValidity())return;try{await navigator.clipboard.writeText(metin());$('durum').textContent='Kopyalandı. Instagram\'dan da yazabilirsin: @byhasanarslan'}catch{$('durum').textContent='Kopyalanamadı, cümleyi seçip kendin kopyala.'}};
+boy();konus('Ağlama, geçti geçti.');
+</script></body></html>
