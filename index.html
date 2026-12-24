@@ -87,7 +87,7 @@ a{color:var(--bal)}
 <p class="s" style="margin-top:14px">Sunucu yok, kız senin telefonunda düşünüyor. <a href="https://github.com/harslan/bizim-kiz">Kodu GitHub'da</a>, istersen <a href="anne.txt">anne.txt</a> dosyasına cümle de önerebilirsin. İlk 85 cümleyi ve kodu Claude Opus 5.6 yazdı. İlham: <a href="https://x.com/Avenoxai/status/2136142035761701114">Avenox'un filmi</a>.</p></section>
 </main><script type="module">
 import {yukle,soyle} from './beyin.js';
-const X_POST='';                       // videonun X'teki numarası gelince buraya
+const X_POST='2136172237376094499';   // cümleler bu postun altında toplanıyor
 const $=i=>document.getElementById(i),AD=['Yeni doğdu','Bebek','Emekliyor','Çocuk','Büyüdü'],IK=[[9,0],[14,0],[21,0],[33,0],[60,.86]],PES=[760,620,560,520,500];
 const j=async f=>(await fetch(f)).json(),cfg=await j('kiz.json'),C=(await(await fetch('anne.txt')).text()).split('\n').map(s=>s.split('|')[0].trim()).filter(Boolean),bil=new Set(C);
 $('n').textContent=C.length;$('sayi').textContent=cfg.sayi.toLocaleString('tr');$('liste').append(...C.map(s=>Object.assign(document.createElement('li'),{textContent:s})));
