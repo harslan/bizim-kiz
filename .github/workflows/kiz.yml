@@ -1,7 +1,7 @@
 # anne.txt değişince kızı yeniden büyütür, sonra sayfayı yayınlar.
 name: Bizim kız
 on:
-  push: { branches: [main] }
+  push: { branches: [deneme] }
   workflow_dispatch:
     inputs:
       buyut: { description: Yeniden büyüt, type: boolean, default: false }
@@ -11,7 +11,6 @@ jobs:
   kiz:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    environment: { name: github-pages, url: '${{ steps.yayin.outputs.page_url }}' }
     steps:
       - uses: actions/checkout@v7
         with: { fetch-depth: 0 }
@@ -31,8 +30,3 @@ jobs:
           git add kiz*.json gunluk.json
           git commit -m "Bizim kız büyüdü"
           git pull --rebase && git push
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
-        with: { path: . }
-      - id: yayin
-        uses: actions/deploy-pages@v5
