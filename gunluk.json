@@ -1,1 +1,14 @@
-[{"gun":1,"tarih":"24 Aralık 2026","cumle":85,"soz":"Ağlama, geçti geçti."}]
+[
+ {
+  "gun": 1,
+  "tarih": "24 Aralık 2026",
+  "cumle": 85,
+  "soz": "Ağlama, geçti geçti."
+ },
+ {
+  "gun": 1,
+  "tarih": "24 Aralık 2026",
+  "cumle": 87,
+  "soz": "Aç mısın, bir şeyler hazırlayayım."
+ }
+]
